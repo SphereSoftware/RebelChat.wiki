@@ -12,7 +12,7 @@ $ git clone git@github.com:SphereSoftware/rebel-chat.git && cd rebel-chat
 $ apm i
 ```
 
-#### ****Link package
+#### Link package
 
 ```bash
 $ apm link .
