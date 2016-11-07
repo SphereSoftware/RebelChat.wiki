@@ -1,0 +1,1 @@
+In order to access `Slack` you should visit https://api.slack.com/docs/oauth-test-tokens and generate token by yourself 
