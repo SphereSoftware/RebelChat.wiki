@@ -1,0 +1,1 @@
+We use skype web to provide you access to your account
