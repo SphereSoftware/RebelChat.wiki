@@ -23,3 +23,6 @@ In order to connect your to `HipChat` team, you should get your `Access Token` a
  * Jabber ID
  * Password
  * API Access Token
+
+
+ https://ecosystem.atlassian.net/wiki/display/HCDEV/HipChat+XMPP+Protocol+Documentation#HipChatXMPPProtocolDocumentation-Discovery
