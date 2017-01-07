@@ -14,6 +14,11 @@ In order to connect your `Slack` team, you should get your `Access Token`.
 * Scroll to find the Team and User that you'd like to create a token for.
 * Click Create token.
 
-
-
 More details [here](https://get.slack.help/hc/en-us/articles/215770388-Create-and-regenerate-API-tokens)
+
+#### How to add Slack Team
+
+* Open `RebelChat`
+* click `+` button on the left hand side bar.
+* click on `Slack` icon
+* Enter your `Access Token`
